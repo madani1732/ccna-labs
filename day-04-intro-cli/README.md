@@ -2,9 +2,7 @@
 
 
 
-###### Goal
-
-
+\## Goal
 
 Learn the Cisco CLI modes, passwords, and how to save the config.
 
@@ -40,15 +38,23 @@ Learn the Cisco CLI modes, passwords, and how to save the config.
 
 \## What I learned
 
+\- enable secret is more secure than enable password.
 
+\- service password-encryption encrypts the current passwords and the future passwords.
 
-\- enable secret is more secure than enable password.)
+\- service password-encryption does not change the enable secret.
+
+\- If I turn it off with "no service password-encryption", the old passwords stay encrypted, but new passwords will not be encrypted.
 
 
 
 \## Mistake
 
-\- ....................................
+\- I thought "service password-encryption" could also change the enable secret.
+
+\- It does not. The enable secret is already protected with a stronger hash (MD5, type 5).
+
+\- Lesson: "service password-encryption" only encrypts the plain passwords, like "enable password".
 
 
 
