@@ -29,5 +29,5 @@ Learn the Cisco CLI modes, passwords, and how to save the config.
 - Lesson: "service password-encryption" only encrypts the plain passwords, like "enable password".
 
 ## Files
-- commands.txt: all commands I used
+- commands.md: all commands I used
 - Day 04 Lab - Basic Device Security.pkt: the Packet Tracer file
